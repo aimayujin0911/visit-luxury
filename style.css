@@ -1058,6 +1058,12 @@ img { max-width: 100%; display: block; }
   letter-spacing: 0.05em;
   transition: all .3s ease;
   resize: vertical;
+  color-scheme: dark;
+}
+.field select option {
+  background: #111114;
+  color: var(--ink);
+  padding: 12px;
 }
 .field input:focus,
 .field select:focus,
