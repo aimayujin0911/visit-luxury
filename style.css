@@ -390,11 +390,20 @@ img { max-width: 100%; display: block; }
 }
 .concept-text .signature {
   margin-top: 48px;
-  font-family: var(--serif-en);
-  font-size: 18px;
-  font-style: italic;
+  margin-bottom: 14px;
+  font-family: var(--serif-jp);
+  font-size: 20px;
   color: var(--gold);
+  letter-spacing: 0.12em;
+  font-weight: 500;
+}
+.concept-text .signature-sub {
+  font-family: var(--serif-jp);
+  font-size: 13px;
+  line-height: 2;
   letter-spacing: 0.1em;
+  color: var(--ink-dim);
+  font-style: italic;
 }
 
 .pillars {
